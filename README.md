@@ -7,21 +7,6 @@ An Excel MIS dashboard that matches purchase bills against vendor invoices, flag
 
 ---
 
-## Dashboard
-
-![Dashboard Preview](Dashboard.png)
-
-
-
----
-
-## Quick Summary
-
-![Summary Preview](Summary.png)
-
-
-
----
 
 ## Business Problem
 
