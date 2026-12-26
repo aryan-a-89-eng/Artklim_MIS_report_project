@@ -1,0 +1,151 @@
+Bill_No,Bill_Date,Vendor_ID,Vendor_Name,Item,Item_Category,Quantity,Unit_Price,Bill_Amount,GST_Percent,Total_With_GST,Department,Payment_Status
+PB-2026-001,2026-09-11,V004,DELHI BEADS EMPORIUM,Glass Seed Beads Pack,Beads & Stones,199,146.63,29179.37,5,30638.34,Design,Paid
+PB-2026-002,2026-09-21,V018,Bansi Print Solutions,Printed Brand Tags,Printing Services,161,11.91,1917.51,5,2013.39,Production,Paid
+PB-2026-003,2026-05-30,V017,Ganesh Jewelry Findings,Brass Earring Hook Pack,Jewelry Components,153,92.14,14097.42,18,16634.96,Admin,Pending
+PB-2026-004,2026-05-27,V015,Royal Wooden Blanks,Box Clutch Wood Base,Wooden Blanks,81,195.88,15866.28,5,16659.59,Design,Pending
+PB-2026-005,2026-06-27,V009,Aarti Velvet & Fabrics,Raw Silk Fabric,Fabric & Textiles,65,470.57,30587.05,12,34257.5,Production,Paid
+PB-2026-006,2026-07-07,V004,Delhi Bead Emporium,Faux Pearl Beads,Beads & Stones,98,181.87,17823.26,5,18714.42,Accounts,Partially Paid
+PB-2026-007,2026-05-02,V013,Mehta Metal Findings,Brass Clutch Clasp,Metal Findings & Chains,151,63.66,9612.66,18,11342.94,Admin,Paid
+PB-2026-008,2026-08-26,V007,Kolkata Prints & Tags,Logo Foil Stickers,Printing Services,27,14.32,386.64,5,405.97,Packaging,Paid
+PB-2026-009,2026-11-05,V008,Rathi Jewelry Components,Brass Earring Hook Pack,Jewelry Components,107,92.89,9939.23,18,11728.29,Packaging,Paid
+PB-2026-010,2026-07-04,V012,Apex Box & Packaging,Rigid Gift Box,Packaging & Boxes,181,87.9,15909.9,18,18773.68,Production,Partially Paid
+PB-2026-011,2026-09-10,V006,Kala Wood Crafts,Box Clutch Wood Base,Wooden Blanks,196,185.15,36289.4,12,40644.13,Accounts,Paid
+PB-2026-012,2026-11-23,V018, Bansi Print Solutions  ,Printed Brand Tags,Printing Services,185,11.79,2181.15,5,2290.21,Design,Paid
+PB-2026-013,2026-10-24,V011,Surya Stone & Crystals,Swarovski-Style Crystals,Beads & Stones,78,401.78,31338.84,18,36979.83,Packaging,Paid
+PB-2026-014,2026-09-15,V016,Patel Packaging Co,Velvet Jewelry Pouch,Packaging & Boxes,174,34.86,6065.64,12,6793.52,Design,Paid
+PB-2026-015,2026-10-08,V018,Bansi Print Solutions,Logo Foil Stickers,Printing Services,77,15.37,1183.49,12,1325.51,Admin,Pending
+PB-2026-016,2026-07-02,V008,Rathi Jewelry Components,Bangle Base Core,Jewelry Components,140,74.95,10493.0,5,11017.65,Production,Paid
+PB-2026-017,2026-09-08,V006,Kala Wood Crafts,Box Clutch Wood Base,Wooden Blanks,118,191.83,22635.94,12,25352.25,Accounts,Partially Paid
+PB-2026-018,2026-07-29,V017,Ganesh Jewelry Findings,Adjustable Ring Base,Jewelry Components,151,46.62,7039.62,5,7391.6,Production,Partially Paid
+PB-2026-019,10-Oct-2026,V009,Aarti Velvet & Fabrics,Micro Velvet Cloth,Fabric & Textiles,38,313.39,11908.82,5,12504.26,Accounts,Paid
+PB-2026-020,2026-10-02,V009,Aarti Velvet & Fabrics,Raw Silk Fabric,Fabric & Textiles,139,468.57,65131.23,18,76854.85,Packaging,Partially Paid
+PB-2026-021,2026-09-03,V007,Kolkata Prints & Tags,Printed Brand Tags,Printing Services,105,12.32,1293.6,18,1526.45,Admin,Paid
+PB-2026-022,2026-09-01,V011,Surya Stone & Crystals,Swarovski-Style Crystals,Beads & Stones,14,403.7,5651.8,12,6330.02,Packaging,Paid
+PB-2026-023,2026-04-15,V008,Rathi Jewelry Components,Brass Earring Hook Pack,Jewelry Components,31,97.2,3013.2,5,3163.86,Admin,Paid
+PB-2026-024,2026-05-03,V016,Patel Packaging Co,Corrugated Shipping Box,Packaging & Boxes,52,46.87,2437.24,18,2875.94,Accounts,Paid
+PB-2026-025,2026-11-24,V018,Bansi Print Solutions,Logo Foil Stickers,Printing Services,186,14.55,2706.3,12,3031.06,Accounts,Paid
+PB-2026-026,2026-07-22,V017,Ganesh Jewelry Findings,Anklet Ghungroo Pack,Jewelry Components,40,126.72,5068.8,5,5322.24,Packaging,Paid
+PB-2026-027,2026-08-29,V018,Bansi Print Solutions,Printed Brand Tags,Printing Services,160,11.66,1865.6,5,1958.88,Production,Paid
+PB-2026-028,2026-04-18,V002,Surat Silk Loom,Micro Velvet Cloth,Fabric & Textiles,28,320.45,8972.6,12,10049.31,Accounts,Paid
+PB-2026-029,2026-08-17,V005,Sharma Trader,Corrugated Shipping Box,Packaging & Boxes,156,48.37,7545.72,5,7923.01,Accounts,Pending
+PB-2026-030,2026-05-19,V004,Delhi Beads Emporium,Glass Seed Beads Pack,Beads & Stones,178,148.97,26516.66,12,29698.66,Accounts,Pending
+PB-2026-031,2026-11-08,V002,Surat Silk Looms,Cotton Silk Fabric,Fabric & Textiles,25,277.27,6931.75,12,7763.56,Production,Paid
+PB-2026-032,2026-05-20,V007,Kolkata Prints & Tags,Logo Foil Stickers,Printing Services,124,14.46,1793.04,5,1882.69,Packaging,Pending
+PB-2026-033,2026-06-03,V003,Moradabad Brass Works,Antique Gold Chain,Metal Findings & Chains,150,105.58,15837.0,18,18687.66,Admin,Paid
+PB-2026-034,2026-04-24,V008,Rathi Jewelry Components,Bangle Base Core,Jewelry Components,114,,8537.46,5,8964.33,Accounts,Paid
+PB-2026-035,2026-05-13,V013,Mehta Metal Findings,Brass Clutch Clasp,Metal Findings & Chains,109,63.47,6918.23,12,7748.42,Packaging,Pending
+PB-2026-036,2026-09-26,V018,Bansi Print Solutions,Logo Foil Stickers,Printing Services,193,14.98,2891.14,5,3035.7,Packaging,Paid
+PB-2026-037,2026-04-15,V019,Kundan Gems & Beads,Glass Seed Beads Pack,Beads & Stones,90,143.36,12902.4,18,15224.83,Accounts,Partially Paid
+PB-2026-038,2026-11-22,V017,Ganesh Jewelry Findings,Bangle Base Core,Jewelry Components,24,78.46,1883.04,5,1977.19,Design,Paid
+PB-2026-039,2026-08-31,V003,Moradabad Brass Works,Magnetic Snap Button,Metal Findings & Chains,70,24.76,1733.2,18,2045.18,Design,Partially Paid
+PB-2026-040,2026-08-31,V002,Surat Silk Looms,Cotton Silk Fabric,Fabric & Textiles,117,284.41,33275.97,18,39265.64,Admin,Paid
+PB-2026-041,2026-11-26,V009,Aarti Velvet & Fabrics,Raw Silk Fabric,Fabric & Textiles,181,459.73,83211.13,5,87371.69,Packaging,Pending
+PB-2026-042,2026-05-04,V010,Noor Embroidery House,Resham Silk Thread,Embroidery Thread & Zari,90,88.65,7978.5,5,8377.43,Production,Pending
+PB-2026-043,2026-09-07,V019,Kundan Gems & Beads,Glass Seed Beads Pack,Beads & Stones,28,150.56,4215.68,18,4974.5,Packaging,Paid
+PB-2026-044,2026-11-25,V012,Apex Box & Packaging,Rigid Gift Box,Packaging & Boxes,72,88.83,6395.76,5,6715.55,Accounts,Partially Paid
+PB-2026-045,2026-09-28,V010,Noor Embroidery House,Antique Dabka Wire,Embroidery Thread & Zari,177,,42602.13,18,50270.51,Admin,Paid
+PB-2026-046,2026-11-25,V004,Delhi Beads Emporium,Kundan Stones Set,Beads & Stones,77,288.46,22211.42,5,23321.99,Admin,Paid
+PB-2026-047,2026-06-09,V010,Noor Embroidery House,Antique Dabka Wire,Embroidery Thread & Zari,63,245.22,15448.86,5,16221.3,Packaging,Partially Paid
+PB-2026-048,2026-08-04,V009,Aarti Velvet & Fabrics,Cotton Silk Fabric,Fabric & Textiles,33,283.76,9364.08,12,10487.77,Production,Paid
+PB-2026-049,2026-06-25,V005,Sharma Traders,Corrugated Shipping Box,Packaging & Boxes,77,46.38,3571.26,12,3999.81,Admin,Pending
+PB-2026-050,2026-08-22,V001,Jaipur Zari & Threads,Gold Zari Thread Spool,Embroidery Thread & Zari,29,125.34,3634.86,18,4289.13,Design,Partially Paid
+PB-2026-051,2026-04-10,V012,Apex Box & Packaging,Corrugated Shipping Box,Packaging & Boxes,151,46.31,6992.81,5,7342.45,Production,Paid
+PB-2026-052,2026-07-03,V002,Surat Silk Looms,Micro Velvet Cloth,Fabric & Textiles,63,325.83,20527.29,18,24222.2,Production,Paid
+PB-2026-053,2026-10-17,V018,Bansi Print Solutions,Custom Care Cards,Printing Services,168,8.2,1377.6,5,1446.48,Design,Paid
+PB-2026-054,2026-11-12,V014,Varanasi Brocade Mills,Cotton Silk Fabric,Fabric & Textiles,55,286.62,15764.1,12,17655.79,Accounts,Paid
+PB-2026-055,2026-06-08,V006,Kala Wood Crafts,Box Clutch Wood Base,Wooden Blanks,37,187.77,6947.49,5,7294.86,Accounts,Paid
+PB-2026-056,2026-05-22,V015,Royal Wooden Blanks,Carved Teak Clutch Blank,Wooden Blanks,88,350.9,30879.2,5,32423.16,Design,Paid
+PB-2026-057,2026-09-16,V007,Kolkata Prints & Tags,Custom Care Cards,Printing Services,94,7.82,735.08,5,771.83,Packaging,Paid
+PB-2026-058,2026-09-12,V017,Ganesh Jewelry Findings,Anklet Ghungroo Pack,Jewelry Components,183,136.25,24933.75,18,29421.82,Packaging,Paid
+PB-2026-059,2026-04-30,V009,Aarti Velvet & Fabrics,Raw Silk Fabric,Fabric & Textiles,158,470.81,74387.98,12,83314.54,Production,Paid
+PB-2026-060,2026-08-31,V014,Varanasi Brocade Mills,Micro Velvet Cloth,Fabric & Textiles,196,329.17,64517.32,12,72259.4,Admin,Partially Paid
+PB-2026-061,2026-04-30,V013,Mehta Metal Findings,Magnetic Snap Button,Metal Findings & Chains,58,24.39,1414.62,18,1669.25,Accounts,Paid
+PB-2026-062,2026-08-12,V018,Bansi Print Solutions,Logo Foil Stickers,Printing Services,194,15.66,3038.04,18,3584.89,Design,Paid
+PB-2026-063,2026-07-20,V003,Moradabad Brass Works,Magnetic Snap Button,Metal Findings & Chains,94,25.31,2379.14,18,2807.39,Production,Paid
+PB-2026-064,2026-08-08,V010,Noor Embroidery House,Antique Dabka Wire,Embroidery Thread & Zari,114,235.83,26884.62,18,31723.85,Packaging,Partially Paid
+PB-2026-065,2026-05-03,V007,Kolkata Prints & Tags,Custom Care Cards,Printing Services,180,8.35,1503.0,18,1773.54,Design,Partially Paid
+PB-2026-066,2026-08-24,V010,Noor Embroidery House,Resham Silk Thread,Embroidery Thread & Zari,150,87.84,13176.0,12,14757.12,Packaging,Paid
+PB-2026-067,2026-07-20,V019,Kundan Gems & Beads,Faux Pearl Beads,Beads & Stones,129,178.95,23084.55,18,27239.77,Design,Partially Paid
+PB-2026-068,2026-07-31,V006,Kala Wood Crafts,Box Clutch Wood Base,Wooden Blanks,31,185.89,5762.59,18,6799.86,Admin,Paid
+PB-2026-069,2026-04-24,V008,Rathi Jewelry Components,Adjustable Ring Base,Jewelry Components,67,46.38,3107.46,5,3262.83,Production,Paid
+PB-2026-070,2026-06-02,V016,Patel Packaging Co,Corrugated Shipping Box,Packaging & Boxes,28,47.79,1338.12,18,1578.98,Admin,Paid
+PB-2026-071,2026-10-01,V013,Mehta Metal Findings,Antique Gold Chain,Metal Findings & Chains,112,107.18,12004.16,18,14164.91,Production,Paid
+PB-2026-072,2026-10-17,V014,Varanasi Brocade Mills,Raw Silk Fabric,Fabric & Textiles,55,463.68,25502.4,18,30092.83,Admin,Pending
+PB-2026-073,2026-04-13,V018, Bansi Print Solutions  ,Printed Brand Tags,Printing Services,41,11.95,489.95,12,548.74,Admin,Partially Paid
+PB-2026-074,2026-08-31,V011,Surya Stone & Crystals,Swarovski-Style Crystals,Beads & Stones,166,433.23,71916.18,18,84861.09,Accounts,Partially Paid
+PB-2026-075,2026-07-24,V006,Kala Wood Crafts,Box Clutch Wood Base,Wooden Blanks,131,189.05,24765.55,5,26003.83,Packaging,Partially Paid
+PB-2026-076,2026-08-03,V008,Rathi Jewelry Components,Adjustable Ring Base,Jewelry Components,122,43.1,5258.2,12,5889.18,Design,Paid
+PB-2026-077,2026-06-25,V011,Surya Stone & Crystals,Glass Seed Beads Pack,Beads & Stones,45,144.76,6514.2,12,7295.9,Design,Paid
+PB-2026-078,2026-04-17,V014,Varanasi Brocade Mills,Brocade Panel,Fabric & Textiles,94,552.34,51919.96,12,58150.36,Production,Paid
+PB-2026-079,2026-10-31,V014, Varanasi Brocade Mills  ,Brocade Panel,Fabric & Textiles,159,574.53,91350.27,5,95917.78,Admin,Pending
+PB-2026-080,2026-08-01,V001,Jaipur Zari & Threads,Resham Silk Thread,Embroidery Thread & Zari,86,87.15,7494.9,12,8394.29,Admin,Partially Paid
+PB-2026-081,2026-10-22,V020,Dinesh Chains & Clasps,Brass Clutch Clasp,Metal Findings & Chains,134,63.18,8466.12,12,9482.05,Accounts,Paid
+PB-2026-082,2026-07-09,V011,Surya Stone & Crystals,Swarovski-Style Crystals,Beads & Stones,195,405.93,79156.35,12,88655.11,Design,Partially Paid
+PB-2026-083,2026-08-15,V001,Jaipur Zari & Threads,Resham Silk Thread,Embroidery Thread & Zari,161,85.55,13773.55,5,14462.23,Production,Pending
+PB-2026-084,2026-05-05,V015,Royal Wooden Blanks,Wooden Clutch Frame,Wooden Blanks,22,214.72,4723.84,12,5290.7,Design,Pending
+PB-2026-085,2026-06-23,V011,Surya Stone & Crystals,Swarovski-Style Crystals,Beads & Stones,81,430.58,34876.98,12,39062.22,Packaging,Paid
+PB-2026-086,2026-07-30,V001,Jaipur Zari & Threads,Antique Dabka Wire,Embroidery Thread & Zari,148,229.25,33929.0,12,38000.48,Design,Paid
+PB-2026-087,2026-10-17,V002,Surat Silk Looms,Cotton Silk Fabric,Fabric & Textiles,73,271.58,19825.34,5,20816.61,Admin,Paid
+PB-2026-088,2026-06-01,V005,Sharma Traders,Velvet Jewelry Pouch,Packaging & Boxes,181,33.65,6090.65,5,6395.18,Accounts,Paid
+PB-2026-089,2026-10-14,V012, Apex Box & Packaging  ,Rigid Gift Box,Packaging & Boxes,165,90.97,15010.05,18,17711.86,Production,Paid
+PB-2026-090,2026-06-19,V004,Delhi Beads Emporium,Glass Seed Beads Pack,Beads & Stones,89,151.14,13451.46,12,15065.64,Accounts,Paid
+PB-2026-091,20-Apr-2026,V019,Kundan Gems & Beads,Kundan Stones Set,Beads & Stones,36,305.92,11013.12,12,12334.69,Admin,Paid
+PB-2026-092,2026-10-21,V019,Kundan Gems & Beads,Glass Seed Beads Pack,Beads & Stones,98,150.49,14748.02,18,17402.66,Packaging,Paid
+PB-2026-093,2026-08-08,V011,Surya Stone & Crystals,Glass Seed Beads Pack,Beads & Stones,117,154.83,18115.11,5,19020.87,Accounts,Paid
+PB-2026-094,2026-09-10,V015,Royal Wooden Blanks,Box Clutch Wood Base,Wooden Blanks,49,188.77,9249.73,18,10914.68,Admin,Paid
+PB-2026-095,2026-09-05,V018,Bansi Print Solutions,Custom Care Cards,Printing Services,129,7.95,1025.55,18,1210.15,Admin,Paid
+PB-2026-096,2026-06-22,V008,Rathi Jewelry Components,Brass Earring Hook Pack,Jewelry Components,81,98.63,7989.03,5,8388.48,Accounts,Partially Paid
+PB-2026-097,2026-09-04,V013,Mehta Metal Findings,Antique Gold Chain,Metal Findings & Chains,17,109.94,1868.98,12,2093.26,Design,Pending
+PB-2026-098,2026-05-25,V012,Apex Box & Packaging,Velvet Jewelry Pouch,Packaging & Boxes,97,,3320.31,18,3917.97,Packaging,Partially Paid
+PB-2026-099,2026-04-03,V017,Ganesh Jewelry Findings,Bangle Base Core,Jewelry Components,31,73.06,2264.86,12,2536.64,Accounts,Partially Paid
+PB-2026-100,2026-10-12,V008,Rathi Jewelry Components,Anklet Ghungroo Pack,Jewelry Components,175,132.75,23231.25,12,26019.0,Production,Paid
+PB-2026-101,2026-06-15,V008,Rathi Jewelry Components,Anklet Ghungroo Pack,Jewelry Components,187,126.66,23685.42,18,27948.8,Admin,Paid
+PB-2026-102,31-Jul-2026,V018,Bansi Print Solutions,Logo Foil Stickers,Printing Services,98,14.89,1459.22,18,1721.88,Admin,Paid
+PB-2026-103,2026-06-30,V015,Royal Wooden Blanks,Carved Teak Clutch Blank,Wooden Blanks,88,331.55,29176.4,5,30635.22,Design,Paid
+PB-2026-104,2026-05-01,V018,Bansi Print Solutions,Logo Foil Stickers,Printing Services,57,14.54,828.78,18,977.96,Accounts,Paid
+PB-2026-105,2026-10-03,V019,Kundan Gems & Beads,Faux Pearl Beads,Beads & Stones,35,185.99,6509.65,12,7290.81,Design,Paid
+PB-2026-106,2026-05-16,V010,Noor Embroidery House,Gold Zari Thread Spool,Embroidery Thread & Zari,191,120.41,22998.31,12,25758.11,Production,Paid
+PB-2026-107,2026-08-20,V010,Noor Embroidery House,Antique Dabka Wire,Embroidery Thread & Zari,42,243.31,10219.02,12,11445.3,Production,Paid
+PB-2026-108,2026-08-25,V010,Noor Embroidery House,Resham Silk Thread,Embroidery Thread & Zari,132,84.49,11152.68,5,11710.31,Production,Paid
+PB-2026-109,2026-11-27,V016,Patel Packaging Co,Rigid Gift Box,Packaging & Boxes,26,89.11,2316.86,5,2432.7,Admin,Paid
+PB-2026-110,2026-05-09,V005,Sharma Traders,Corrugated Shipping Box,Packaging & Boxes,87,46.01,4002.87,5,4203.01,Production,Partially Paid
+PB-2026-111,2026-10-13,V014, Varanasi Brocade Mills  ,Raw Silk Fabric,Fabric & Textiles,143,444.62,63580.66,12,71210.34,Packaging,Partially Paid
+PB-2026-112,2026-07-19,V010,Noor Embroidery House,Antique Dabka Wire,Embroidery Thread & Zari,168,229.45,38547.6,18,45486.17,Production,Paid
+PB-2026-113,2026-09-08,V007,Kolkata Prints & Tags,Custom Care Cards,Printing Services,179,7.66,1371.14,5,1439.7,Design,Partially Paid
+PB-2026-114,2026-04-20,V006,Kala Wood Crafts,Wooden Clutch Frame,Wooden Blanks,114,218.91,24955.74,18,29447.77,Accounts,Paid
+PB-2026-115,2026-04-09,V008,Rathi Jewelry Components,Adjustable Ring Base,Jewelry Components,190,44.02,8363.8,12,9367.46,Production,Paid
+PB-2026-116,2026-11-23,V009,Aarti Velvet & Fabrics,Raw Silk Fabric,Fabric & Textiles,118,432.66,51053.88,5,53606.57,Design,Paid
+PB-2026-117,2026-10-29,V005,Sharma Traders,Rigid Gift Box,Packaging & Boxes,25,86.99,2174.75,12,2435.72,Admin,Partially Paid
+PB-2026-118,2026-11-22,V010,Noor Embroidery House,Resham Silk Thread,Embroidery Thread & Zari,41,84.73,3473.93,12,3890.8,Accounts,Paid
+PB-2026-119,2026-08-07,V018,Bansi Print Solutions,Custom Care Cards,Printing Services,122,7.66,934.52,5,981.25,Accounts,Paid
+PB-2026-120,2026-09-02,V009,Aarti Velvet & Fabrics,Cotton Silk Fabric,Fabric & Textiles,33,272.41,8989.53,18,10607.65,Admin,Partially Paid
+PB-2026-121,2026-11-30,V001,Jaipur Zari & Threads,Antique Dabka Wire,Embroidery Thread & Zari,78,241.83,18862.74,5,19805.88,Accounts,Partially Paid
+PB-2026-122,2026-09-14,V015,Royal Wooden Blanks,Carved Teak Clutch Blank,Wooden Blanks,56,356.9,19986.4,12,22384.77,Accounts,Paid
+PB-2026-123,2026-07-30,V012,Apex Box & Packaging,Velvet Jewelry Pouch,Packaging & Boxes,95,34.37,3265.15,5,3428.41,Design,Paid
+PB-2026-124,2026-07-15,V016,Patel Packaging Co,Velvet Jewelry Pouch,Packaging & Boxes,179,36.56,6544.24,18,7722.2,Production,Pending
+PB-2026-125,2026-04-23,V011, Surya Stone & Crystals  ,Faux Pearl Beads,Beads & Stones,92,173.09,15924.28,12,17835.19,Admin,Paid
+PB-2026-126,2026-09-16,V018,Bansi Print Solutions,Custom Care Cards,Printing Services,115,7.64,878.6,18,1036.75,Packaging,Partially Paid
+PB-2026-127,2026-10-11,V016,Patel Packaging Co,Corrugated Shipping Box,Packaging & Boxes,123,49.25,6057.75,5,6360.64,Packaging,Partially Paid
+PB-2026-128,2026-05-04,V010,Noor Embroidery House,Resham Silk Thread,Embroidery Thread & Zari,188,84.87,15955.56,5,16753.34,Admin,Paid
+PB-2026-129,2026-09-29,V006,Kala Wood Crafts,Carved Teak Clutch Blank,Wooden Blanks,151,323.46,48842.46,12,54703.56,Production,Paid
+PB-2026-130,2026-11-02,V004,Delhi Beads Emporium,Swarovski-Style Crystals,Beads & Stones,40,426.2,17048.0,5,17900.4,Accounts,Paid
+PB-2026-131,2026-08-09,V009,Aarti Velvet & Fabrics,Brocade Panel,Fabric & Textiles,133,576.41,76662.53,5,80495.66,Accounts,Partially Paid
+PB-2026-132,2026-05-08,V013,Mehta Metal Findings,Brass Clutch Clasp,Metal Findings & Chains,163,65.05,10603.15,5,11133.31,Production,Paid
+PB-2026-133,2026-10-15,V014,Varanasi Brocade Mills,Micro Velvet Cloth,Fabric & Textiles,139,312.55,43444.45,5,45616.67,Packaging,Paid
+PB-2026-134,2026-11-01,V019,Kundan Gems & Beads,Swarovski-Style Crystals,Beads & Stones,48,417.75,20052.0,12,22458.24,Packaging,Paid
+PB-2026-135,2026-08-20,V018, Bansi Print Solutions  ,Custom Care Cards,Printing Services,126,8.35,1052.1,5,1104.7,Design,Partially Paid
+PB-2026-136,2026-07-08,V008,Rathi Jewelry Components,Anklet Ghungroo Pack,Jewelry Components,21,127.64,2680.44,12,3002.09,Accounts,Pending
+PB-2026-137,2026-09-17,V005,Sharma Traders,Velvet Jewelry Pouch,Packaging & Boxes,19,,640.11,18,755.33,Packaging,Paid
+PB-2026-138,2026-11-10,V015,Royal Wooden Blanks,Wooden Clutch Frame,Wooden Blanks,144,229.03,32980.32,5,34629.34,Design,Pending
+PB-2026-139,2026-11-09,V005,Sharma Traders,Rigid Gift Box,Packaging & Boxes,130,92.53,12028.9,12,13472.37,Packaging,Partially Paid
+PB-2026-140,2026-09-25,V013,Mehta Metal Findings,Magnetic Snap Button,Metal Findings & Chains,30,25.88,776.4,18,916.15,Admin,Pending
+PB-2026-141,2026-06-21,V016,Patel Packaging Co,Corrugated Shipping Box,Packaging & Boxes,19,48.56,922.64,5,968.77,Packaging,Paid
+PB-2026-142,2026-10-09,V003,Moradabad Brass Works,Antique Gold Chain,Metal Findings & Chains,35,112.86,3950.1,18,4661.12,Production,Pending
+PB-2026-043,2026-09-07,V019,Kundan Gems & Beads,Glass Seed Beads Pack,Beads & Stones,28,150.56,4215.68,18,4974.5,Packaging,Paid
+PB-2026-077,2026-06-25,V011,Surya Stone & Crystals,Glass Seed Beads Pack,Beads & Stones,45,144.76,6514.2,12,7295.9,Design,Paid
+PB-2026-008,2026-08-26,V007,Kolkata Prints & Tags,Logo Foil Stickers,Printing Services,27,14.32,386.64,5,405.97,Packaging,Paid
+PB-2026-012,2026-11-23,V018,Bansi Print Solutions,Printed Brand Tags,Printing Services,185,11.79,2181.15,5,2290.21,Design,Paid
+PB-2026-084,2026-05-05,V015,Royal Wooden Blanks,Wooden Clutch Frame,Wooden Blanks,22,214.72,4723.84,12,5290.7,Design,Pending
+PB-2026-015,2026-10-08,V018,Bansi Print Solutions,Logo Foil Stickers,Printing Services,77,15.37,1183.49,12,1325.51,Admin,Pending
+PB-2026-076,2026-08-03,V008,Rathi Jewelry Components,Adjustable Ring Base,Jewelry Components,122,43.1,5258.2,12,5889.18,Design,Paid
+PB-2026-092,2026-10-21,V019,Kundan Gems & Beads,Glass Seed Beads Pack,Beads & Stones,98,150.49,14748.02,18,17402.66,Packaging,Paid
