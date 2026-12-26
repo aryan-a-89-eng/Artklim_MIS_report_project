@@ -8,7 +8,7 @@ An Excel MIS dashboard that matches purchase bills against vendor invoices, flag
 
 ## Dashboard
 
-Dashboard.png
+![Dashboard Preview](Dashboard.png)
 
 
 
@@ -16,7 +16,7 @@ Dashboard.png
 
 ## Quick Summary
 
-<!-- Add your Quick Summary screenshot below this line -->
+![Summary Preview](Summary.png)
 
 
 
@@ -103,6 +103,9 @@ Microsoft Excel, Pivot Tables and Slicers, XLOOKUP, COUNTIF and COUNTIFS, SUMIFS
 ```
 ├── data_raw/                            # Raw synthetic data
 ├── MIS_Reconciliation_Dashboard.xlsx    # Excel workbook with the full dashboard
+├── MIS_Reconciliation_Project.pdf       # Pdf with project summary
+├── Dashboard.png
+├── Summary.png
 └── README.md
 ```
 
