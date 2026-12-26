@@ -1,5 +1,4 @@
-
-[README.md](https://github.com/user-attachments/files/36868343/README.md)
+[README.md](https://github.com/user-attachments/files/36868385/README.3.md)
 # Purchase Bill vs Vendor Invoice Reconciliation: MIS Report (Excel)
 
 An Excel MIS dashboard that matches purchase bills against vendor invoices, flags discrepancies, and summarises billing and payment status for management.
@@ -10,7 +9,7 @@ An Excel MIS dashboard that matches purchase bills against vendor invoices, flag
 
 ## Dashboard
 
-<!-- Add your dashboard screenshot below this line -->
+![Dashboard Preview](Dashboard.png)
 
 
 
@@ -18,7 +17,7 @@ An Excel MIS dashboard that matches purchase bills against vendor invoices, flag
 
 ## Quick Summary
 
-<!-- Add your Quick Summary screenshot below this line -->
+![Summary Preview](Summary.png)
 
 
 
@@ -105,6 +104,9 @@ Microsoft Excel, Pivot Tables and Slicers, XLOOKUP, COUNTIF and COUNTIFS, SUMIFS
 ```
 ├── data_raw/                            # Raw synthetic data
 ├── MIS_Reconciliation_Dashboard.xlsx    # Excel workbook with the full dashboard
+├── MIS_Reconciliation_Project.pdf       # Pdf with project summary
+├── Dashboard.png
+├── Summary.png
 └── README.md
 ```
 
